@@ -4,6 +4,10 @@
 .footer__logo-img { height: 24px; width: auto; }
 .footer__copy { font-size: 14px; color: var(--t3); }
 
+.footer__legal { display: flex; flex-wrap: wrap; justify-content: center; gap: 6px 20px; }
+.footer__legal a { font-size: 14px; color: var(--t3); transition: color .2s; }
+.footer__legal a:hover { color: var(--t1); }
+
 .footer__socials { display: flex; gap: 8px; }
 .footer__socials a {
   display: flex; align-items: center; justify-content: center;

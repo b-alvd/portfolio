@@ -12,7 +12,7 @@ export default function Experience() {
   return (
     <section className="section experience" id="experience" ref={ref}>
       <div className="container section__grid">
-        <h2 className="section-label"><span className="section-num">04</span>Parcours</h2>
+        <h2 className="section-label"><span className="section-num">05</span>Parcours</h2>
 
         <ol className="timeline">
           {experiences.map((exp, i) => (

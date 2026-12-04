@@ -39,6 +39,7 @@
   background: rgba(239,68,68,.08); border: 1px solid rgba(239,68,68,.25);
 }
 .cf-submit { align-self: flex-start; margin-top: 4px; }
+.cf-legal { font-size: 13px; color: var(--t3); }
 .cf-spin {
   width: 14px; height: 14px; border-radius: 50%;
   border: 2px solid currentColor; border-top-color: transparent;

@@ -1,6 +1,7 @@
 import { useState } from 'react'
 import { useScrollReveal } from '../hooks/useScrollReveal'
 import { ArrowRightIcon, ArrowUpRightIcon, CheckIcon } from '../components/Icons'
+import { openQuote } from '../components/QuoteModal'
 import './Contact.css'
 
 const API_URL = 'https://portfolio-email-back-tau.vercel.app/api/send-email'
@@ -27,7 +28,7 @@ export default function Contact() {
   return (
     <section className="section contact" id="contact" ref={ref}>
       <div className="container section__grid">
-        <h2 className="section-label"><span className="section-num">05</span>Contact</h2>
+        <h2 className="section-label"><span className="section-num">06</span>Contact</h2>
 
         <div className="contact__inner">
           <div className="contact__info reveal-child">
@@ -40,6 +41,10 @@ export default function Contact() {
               <a href="https://github.com/b-alvd" target="_blank" rel="noopener noreferrer" className="link">
                 GitHub <ArrowUpRightIcon size={14} />
               </a>.
+            </p>
+            <p className="contact__desc">
+              Besoin d’un devis ?{' '}
+              <button className="link" onClick={() => openQuote()}>Remplir le formulaire de devis <ArrowRightIcon size={14} /></button>
             </p>
           </div>
 
@@ -77,6 +82,10 @@ export default function Contact() {
                     ? <><span className="cf-spin" /> Envoi...</>
                     : <>Envoyer le message <ArrowRightIcon /></>}
                 </button>
+                <p className="cf-legal">
+                  Vos informations servent uniquement à vous répondre.{' '}
+                  <a href="/confidentialite" target="_blank" rel="noopener" className="link">En savoir plus</a>
+                </p>
               </form>
             )}
           </div>

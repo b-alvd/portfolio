@@ -45,7 +45,7 @@ export default function Stack() {
   return (
     <section className="section stack" id="stack" ref={ref}>
       <div className="container section__grid">
-        <h2 className="section-label"><span className="section-num">03</span>Stack</h2>
+        <h2 className="section-label"><span className="section-num">04</span>Stack</h2>
 
         <div className="stack__cols">
           {categories.map((cat, i) => {
